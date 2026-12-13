@@ -12,7 +12,7 @@
     <img src="https://img.shields.io/github/followers/simichakma?label=Followers&style=for-the-badge&color=0E75B6" alt="GitHub Followers" />
   </a>
   <a href="https://github.com/simichakma?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-16-36BCF7?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" />
+    <img src="https://img.shields.io/badge/Repositories-26-36BCF7?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" />
   </a>
   <a href="https://www.linkedin.com/in/simi-chakma-518110227/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
