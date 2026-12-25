@@ -26,7 +26,7 @@
 <tr>
 <td width="55%" valign="top">
 
-I'm a **Full Stack Software Developer** specializing in **Python, Django and Laravel**, with hands-on experience building **ERP systems** for real businesses. I develop scalable, production-ready web applications end to end, from database design and back-end logic to responsive, user-friendly interfaces.
+**Full Stack Developer** building **ERP systems** and web apps with **Python, Django and Laravel**.
 
 - 🛠️ &nbsp;Building business systems with **Django & Laravel**
 - 🧪 &nbsp;Automating tests with **Selenium, Pytest & Playwright**
