@@ -12,7 +12,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/simi-chakma-518110227/"><img src="https://img.shields.io/badge/LinkedIn-Simi%20Chakma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:simichakma139@gmail.com"><img src="https://img.shields.io/badge/Email-simichakma139-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=simichakma&label=Profile%20Views&color=0E75B6&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <br/>
