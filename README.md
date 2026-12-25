@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:0E75B6,100:36BCF7&height=230&section=header&text=Simi%20Chakma&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Software%20Developer%20%E2%80%A2%20QA%20Automation%20%E2%80%A2%20ML%20Enthusiast&descAlignY=62&descSize=17&stroke=36BCF7&strokeWidth=1" alt="Simi Chakma" width="100%" />
+    <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:0E75B6,100:36BCF7&height=230&section=header&text=Simi%20Chakma&fontSize=60&fontColor=1E90FF&animation=fadeIn&fontAlignY=40&desc=Software%20Developer%20%E2%80%A2%20QA%20Automation%20%E2%80%A2%20ML%20Enthusiast&descAlignY=62&descSize=17&stroke=FFFFFF&strokeWidth=1" alt="Simi Chakma" width="100%" />
 </p>
 
 <p align="center">
@@ -218,5 +218,4 @@ ML model that **detects fraudulent transactions**: data cleaning, class-imbalanc
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:0E75B6,100:0D1117&height=120&section=footer" width="100%" alt="footer" />
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,100:0E75B6&height=100&section=footer" width="100%" alt="footer" />
-</p>
+
